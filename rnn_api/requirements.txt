@@ -1,7 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 fastapi
 uvicorn
+torch
 numpy
 pandas
 scikit-learn
-tensorflow
-yfinance
+joblib
+pydantic
